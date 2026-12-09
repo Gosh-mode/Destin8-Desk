@@ -1,6 +1,12 @@
 # Destin8 Desk
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+
 **A local, bilingual Manifest conversion tool for freight-forwarding teams.**
+
+![Destin8 Desk application preview](./docs/images/app-preview.jpg)
+
+*Application interface preview.*
 
 Destin8 Desk converts customer-provided Manifest spreadsheets into three CSV files for the Destin8 workflow:
 
@@ -30,21 +36,19 @@ This is an author-reported workflow result, not an independently audited benchma
 
 ## Get the source
 
-Download the complete v0.3.0 source bundle:
+The current repository is being populated from the v0.3.0 source bundle. The complete source archive is available separately:
 
-Browse the source files in this repository. The tagged source ZIP will be attached to the first GitHub release after the project files are uploaded.
-
-The archive contains the application source, tests, Python CLI, Electron desktop wrapper, build workflow, and detailed setup instructions in `destin8-desk/README.md`.
+- [Download Destin8 Desk v0.3.0 source ZIP](https://github.com/Gosh-mode/Destin8-Desk/releases) *(release attachment to be added)*
 
 ## Run on Windows
 
 1. Install Node.js 22 LTS.
-2. Download and extract `Destin8-Desk-v0.3.0-source.zip`.
+2. Download and extract the v0.3.0 source bundle.
 3. Open the extracted `destin8-desk` folder.
 4. Run `start-web.bat`.
 5. Open the local address shown in the terminal (normally `http://localhost:5173/`).
 
-For desktop packaging, see the project README and GitHub Actions workflow in the source archive. Prebuilt Windows/macOS/Linux installers are not included in this source-only release.
+For desktop packaging, see the project README and GitHub Actions workflow in the source bundle. Prebuilt Windows/macOS/Linux installers are not included in this source-only release.
 
 ## Privacy and data handling
 
@@ -56,4 +60,4 @@ The v0.3.0 source bundle includes automated tests for the conversion logic. The 
 
 ## License
 
-MIT License. See the `LICENSE` file inside the source archive.
+This project is licensed under the [MIT License](./LICENSE).
