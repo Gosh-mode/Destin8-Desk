@@ -36,9 +36,8 @@ This is an author-reported workflow result, not an independently audited benchma
 
 ## Get the source
 
-The current repository is being populated from the v0.3.0 source bundle. The complete source archive is available separately:
-
-- [Download Destin8 Desk v0.3.0 source ZIP](https://github.com/Gosh-mode/Destin8-Desk/releases) *(release attachment to be added)*
+- [Download the complete Destin8 Desk v0.3.0 source ZIP](./Destin8-Desk-v0.3.0-source.zip)
+- Or browse the application source files directly in this repository.
 
 ## Run on Windows
 
