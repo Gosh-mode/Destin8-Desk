@@ -4,7 +4,7 @@
 
 **A local, bilingual Manifest conversion tool for freight-forwarding teams.**
 
-![Destin8 Desk application preview](./docs/images/app-preview.jpg)
+![Destin8 Desk application preview](./Destin8-Desk-app-preview.jpg)
 
 *Application interface preview.*
 
