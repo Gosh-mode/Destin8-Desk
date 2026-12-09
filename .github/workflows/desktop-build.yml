@@ -1,0 +1,74 @@
+name: Build desktop app
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    name: Windows portable EXE
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm install
+      - run: python -m pip install -r python/requirements.txt
+      - run: npm test
+      - run: npm run desktop:win
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Destin8-Desk-Windows
+          path: release/*.exe
+          if-no-files-found: error
+
+  macos:
+    name: macOS DMG
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm install
+      - run: python -m pip install -r python/requirements.txt
+      - run: npm test
+      - run: npm run desktop:mac
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Destin8-Desk-macOS
+          path: release/*.dmg
+          if-no-files-found: error
+
+  linux:
+    name: Linux AppImage
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm install
+      - run: python -m pip install -r python/requirements.txt
+      - run: npm test
+      - run: npm run desktop:linux
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Destin8-Desk-Linux
+          path: release/*.AppImage
+          if-no-files-found: error

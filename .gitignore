@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.python-version
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+release/

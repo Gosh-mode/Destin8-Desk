@@ -1,0 +1,72 @@
+{
+  "name": "destin8-desk",
+  "private": false,
+  "version": "0.3.0",
+  "description": "Local bilingual customer manifest converter for Destin8 import files",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12.0",
+    "npm": ">=10"
+  },
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "node --experimental-strip-types --test tests/destin8.test.ts && python -m unittest discover -s tests -p 'test_*.py'",
+    "desktop:win": "npm run build && electron-builder --win portable",
+    "desktop:mac": "npm run build && electron-builder --mac dmg",
+    "desktop:linux": "npm run build && electron-builder --linux AppImage"
+  },
+  "dependencies": {
+    "lucide-react": "^0.510.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.16.5",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "typescript": "^5.7.0",
+    "vite": "^8.2.0",
+    "electron": "^45.0.0",
+    "electron-builder": "^26.16.1"
+  },
+  "main": "electron/main.cjs",
+  "build": {
+    "appId": "com.destin8desk.app",
+    "productName": "Destin8 Desk",
+    "asar": true,
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "package.json"
+    ],
+    "artifactName": "${productName}-${version}-${os}-${arch}.${ext}",
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "mac": {
+      "target": [
+        "dmg"
+      ]
+    },
+    "linux": {
+      "target": [
+        "AppImage"
+      ]
+    }
+  }
+}
