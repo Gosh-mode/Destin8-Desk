@@ -32,7 +32,7 @@ This is an author-reported workflow result, not an independently audited benchma
 
 Download the complete v0.3.0 source bundle:
 
-- [Destin8-Desk-v0.3.0-source.zip](./Destin8-Desk-v0.3.0-source.zip)
+Browse the source files in this repository. The tagged source ZIP will be attached to the first GitHub release after the project files are uploaded.
 
 The archive contains the application source, tests, Python CLI, Electron desktop wrapper, build workflow, and detailed setup instructions in `destin8-desk/README.md`.
 
